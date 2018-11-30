@@ -1,4 +1,4 @@
-## 对象创建的过程
+##  对象创建的过程
 
 ![image](https://raw.githubusercontent.com/whadmin/mydoc/master/jvm/%E5%AF%B9%E8%B1%A1%E7%9A%84%E5%88%9B%E5%BB%BA%E8%BF%87%E7%A8%8B%20.png)
 
